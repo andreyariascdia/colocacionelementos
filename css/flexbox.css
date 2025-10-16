@@ -7,3 +7,32 @@ section:nth-child(2n+1) {
 }
 
 /* Flexbox */
+main {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  padding:10px;
+}
+section {
+  border: 1px solid #cccc;
+  border-radius: 10px;
+  padding:20px;
+  font-weight: bold;
+  font-size:1.3rem;
+  box-sizing: border-box;
+}
+#datosgenerales{
+  flex: 0 0 100%
+}
+#habilidadespersonales,#conocimientos {
+  flex: 0 0 calc(50%-10px);
+}
+#trabajosanteriores,
+#habilidadesprogramacion,
+#proyectosanteriores {
+  flex: 0 0 calc(33%-10px);
+}
+#idiomas,
+#medioscontacto {
+  flex: 0 0 calc(50%-10px);
+}
